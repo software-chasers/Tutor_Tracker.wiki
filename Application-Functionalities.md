@@ -2,3 +2,4 @@ The main idea behind the application is to ease the administration of tracking t
 
 Below is they app UML diagram showing how a tutor interacts with the app
 ![The App UML for Tutors](https://github.com/KhanyileBN/dummy-repo/blob/master/layout.png)
+
