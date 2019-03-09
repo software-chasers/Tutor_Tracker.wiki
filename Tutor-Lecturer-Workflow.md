@@ -10,5 +10,4 @@ Students are able to sign up by registering their details and taken to their Hom
 
 ### Lecturer Workflow
 
-Lecturers are able to login on the application using their Wits credentials. The lecturers view has a list of students who are tutors to the courses they teach. Lecturers are able to scan QR codes generated on the student's app to verify that tutors were indeed present at the tutorial. 
-
+Lecturers are able to login on the application using their Wits credentials. The lecturers view has a list of students who are tutors to the courses they teach. Lecturers are able to scan QR codes generated on the student's app to verify that tutors were indeed present at the tutorial.
