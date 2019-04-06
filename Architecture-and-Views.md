@@ -21,10 +21,10 @@ Area: Persistence, describes architecturally significant persistent elements in 
 # 2. Architectural Goals and Constraints
 We highlight a few some notable requirements and constraints
 
-## 2.1 Server side
+## 2.1 Server Side
 Tutor-Tracker is a mainly a mobile application, a web application may also be developed if time allows. The underlying client Operating System is Android. If a web application is developed, it is envisaged that it would work on any OS(Linux, MAC and Windows). The lamp server will be used as the database server, this will need internet connection via HTTPS.
 
-## 2.2 Client side
+## 2.2 Client Side
 Users will access the application on their Android handsets. The handsets' Android version must be 5.1(Lollipop_MR1) and above
 
 ## 2.3 Persistence
@@ -36,7 +36,7 @@ The system will be subjected to several continuous testing (unit testing, integr
 ## 2.5 Performance
 The application responds to any request under standard database and web server timeouts (30 seconds). The system performance depends on the mobile handset, network and internet connection capabilities. Other tasks like generating and scanning many QR codes in a short space of time may take _more_ time. 
 
-## 2.6 Development tools
+## 2.6 Development Tools
 The project incorporates many development tools.
 * Programming: [Java](https://www.java.com/en/)
 * Testing: [Codecov](https://codecov.io/)
@@ -48,3 +48,20 @@ The project incorporates many development tools.
 
 # 3. Architecturally Significant Use Cases
 Use Case Diagram:
+
+# 4. Logical (Class) View 
+
+This is a description of the logical view of the architecture. It describes the most important classes, their organization in service packages and subsystems, and the organization of these subsystems into layers. It also describes the most important use-case realizations, for example, the dynamic aspects of the architecture. A class diagram is included to illustrate the relationships between architecturally significant classes, subsystems, packages and layers.
+
+## 4.1 Layering
+
+The Tutor-Tracker application is divided into 3 layers. The layering model used is based on associating each layer with a particular responsibility. This model was chosen because it separates various responsibilities from one another to improve app development, re-usability and maintenance.
+
+![](https://github.com/KhanyileBN/dummy-repo/blob/master/3%20Tier%20Layers.png)
+
+## 4.2 Architecturally Significant Design Packages
+
+Class Diagram:
+
+# 5. Process View
+A description of the process view of the architecture. 
