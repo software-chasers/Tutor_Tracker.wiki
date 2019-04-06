@@ -55,9 +55,7 @@ This is a description of the logical view of the architecture. It describes the 
 
 ## 4.1 Layering
 
-The Tutor-Tracker application is divided into 3 layers. The layering model used is based on associating each layer with a particular responsibility. This model was chosen because it separates various responsibilities from one another to improve app development, re-usability and maintenance.
-
-![](https://github.com/KhanyileBN/dummy-repo/blob/master/3%20Tier%20Layers.png)
+The Tutor-Tracker application is divided into 3 layers. The layering model used is based on associating each layer with a particular responsibility. This model was chosen because it separates various responsibilities from one another to improve app development, re-usability and maintenance. [[https://github.com/KhanyileBN/dummy-repo/blob/master/3%20Tier%20Layers.png|center|100px|3-Tier]]
 
 ## 4.2 Architecturally Significant Design Packages
 
