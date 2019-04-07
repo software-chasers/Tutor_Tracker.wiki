@@ -99,7 +99,7 @@ The following is an ER diagram which represents how the database looks and all t
 From that, a class is made for each table in the database, and that makes it possible to access the database.
 
 Entity Relationship Diagram:
-![](https://github.com/)
+![](https://github.com/KhanyileBN/dummy-repo/blob/master/erd.png)
 
 
 
