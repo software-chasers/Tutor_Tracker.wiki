@@ -62,4 +62,45 @@ The Tutor-Tracker application is divided into 3 layers. The layering model used 
 Class Diagram:
 
 # 5. Process View
-A description of the process view of the architecture. 
+A description of the process view of the architecture. It elaborates the run time behavior of the system. The diagram below illustrates how a student may interact with the application. Processes exist to support signing up, logging in, applying for being a tutor, registering tutorial activities and many others. 
+
+Sequence Diagram:
+![](https://github.com/KhanyileBN/dummy-repo/blob/master/layout.png)
+
+# 6. Development View
+
+The figure below is a component diagram. It shows the system’s physical structure and pays attention to the system’s components and how they relate.
+
+Component Diagram:
+![](https://github.com/KhanyileBN/dummy-repo/blob/master/component-diagram.png)
+
+# 7. Physical View
+
+Since Tutor-Tracker is a mobile app that has functionalities that request private information such as passwords and person numbers, it makes sense to host the database in a remote server(LAMP). Most of the processing (generating the login validation, data storing) is done in the back-end, so that the client computer does not spend too much of CPU power. 
+
+The diagram below illustrates the flow of data from when it is entered to different functionalities.
+Deployment Diagram:
+![](https://github.com/KhanyileBN/dummy-repo/blob/master/3%20Tier%20Layers.png)
+
+The client layer contains the graphical user interfaces. The actions of the different views are handled by controller classes. Controller classes invokes and instantiates objects of model classes that contain business logic. This is done to reduce complexity.
+
+A dichotomy of the model classes can be made; the business layer and the data layer. The business layer contains the main entity classes that process the actual functions. Interactions with the DBMS manipulate the data layer.
+
+# 8. Data View
+
+The following is an ER diagram which represents how the database looks and all the attributes and tables. The database implementation for this ER diagram is done using MySQL. The main tables are:
+
+1. User
+2. Student
+3. Lecturer
+4. Tutor
+5. Course
+
+From that, a class is made for each table in the database, and that makes it possible to access the database.
+
+Entity Relationship Diagram:
+![](https://github.com/)
+
+
+
+
