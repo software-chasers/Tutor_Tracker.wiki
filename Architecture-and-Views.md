@@ -64,8 +64,11 @@ Class Diagram:
 # 5. Process View
 A description of the process view of the architecture. It elaborates the run time behavior of the system. The diagram below illustrates how a student may interact with the application. Processes exist to support signing up, logging in, applying for being a tutor, registering tutorial activities and many others. 
 
-Sequence Diagram:
+Tutor Sequence Diagram:
 ![](https://github.com/KhanyileBN/dummy-repo/blob/master/layout.png)
+
+Lecturer Sequence Diagram:
+![](https://github.com/KhanyileBN/dummy-repo/blob/master/2019-04-08.png)
 
 # 6. Development View
 
