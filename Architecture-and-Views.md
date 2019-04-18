@@ -68,7 +68,7 @@ Tutor Sequence Diagram:
 ![](https://github.com/KhanyileBN/dummy-repo/blob/master/layout.png)
 
 Lecturer Sequence Diagram:
-![](https://github.com/KhanyileBN/dummy-repo/blob/master/2019-04-08.png)
+![](https://github.com/KhanyileBN/dummy-repo/blob/master/lecture-layout.png)
 
 # 6. Development View
 
