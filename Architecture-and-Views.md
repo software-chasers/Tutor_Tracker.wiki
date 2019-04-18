@@ -75,7 +75,7 @@ Lecturer Sequence Diagram:
 The figure below is a component diagram. It shows the system’s physical structure and pays attention to the system’s components and how they relate.
 
 Component Diagram:
-![](https://github.com/KhanyileBN/dummy-repo/blob/master/component-diagram.png)
+![](https://github.com/KhanyileBN/dummy-repo/blob/master/component%20diagram.png)
 
 # 7. Physical View
 
@@ -99,10 +99,7 @@ The following is an ER diagram which represents how the database looks and all t
 4. Tutor
 5. Course
 
-From that, a class is made for each table in the database, and that makes it possible to access the database.
-
-Entity Relationship Diagram:
-![](https://github.com/KhanyileBN/dummy-repo/blob/master/erd.png)
+From that, a class is made for each table in the database, and that makes it possible to read and write to the database.
 
 
 
