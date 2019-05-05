@@ -83,7 +83,7 @@ Since Tutor-Tracker is a mobile app that has functionalities that request privat
 
 The diagram below illustrates the flow of data from when it is entered to different functionalities.
 Deployment Diagram:
-![](https://github.com/KhanyileBN/dummy-repo/blob/master/3%20Tier%20Layers.png)
+![](https://github.com/KhanyileBN/dummy-repo/blob/master/deployment_diagram.png)
 
 The client layer contains the graphical user interfaces. The actions of the different views are handled by controller classes. Controller classes invokes and instantiates objects of model classes that contain business logic. This is done to reduce complexity.
 
