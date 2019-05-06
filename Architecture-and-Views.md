@@ -1,10 +1,10 @@
 # 1. Architectural Representation
 
-This document presents the architecture as a series of views; use case view, logical view, process view, deployment view and implementation view. These views underlie the Unified Modeling Language model. This document also describes the data view, performance and quality views of the system.
+This document presents the architecture as a series of views; use case view, logical view, process view, deployment view, and implementation view. These views underlie the Unified Modeling Language model. This document also describes the data view, performance and quality views of the system.
 
 ## 1.1 Logical View 
 Audience: Designers, Programmers, Testing staff
-Area: Functional requirements & System layers, describes the design of object model
+Area: Functional requirements & System layers, describes the design of the object model
 
 ## 1.2 Process View 
 Audience: Programmers
@@ -22,7 +22,7 @@ Area: Persistence, describes architecturally significant persistent elements in 
 We highlight a few some notable requirements and constraints
 
 ## 2.1 Server Side
-Tutor-Tracker is a mainly a mobile application, a web application may also be developed if time allows. The underlying client Operating System is Android. If a web application is developed, it is envisaged that it would work on any OS(Linux, MAC and Windows). The lamp server will be used as the database server, this will need internet connection via HTTPS.
+Tutor-Tracker is mainly a mobile application, a web application may also be developed if time allows. The underlying client Operating System is Android. If a web application is developed, it is envisaged that it would work on any OS(Linux, MAC, and Windows). The lamp server will be used as the database server, this will need an internet connection via HTTPS.
 
 ## 2.2 Client Side
 Users will access the application on their Android handsets. The handsets' Android version must be 5.1(Lollipop_MR1) and above
@@ -34,7 +34,7 @@ All the data will be saved in the central server. This is a relational database 
 The system will be subjected to several continuous testing (unit testing, integration testing, system testing) before being deployed to make sure that the system is reliable. These tests will be implemented at every sprint of development.
 
 ## 2.5 Performance
-The application responds to any request under standard database and web server timeouts (30 seconds). The system performance depends on the mobile handset, network and internet connection capabilities. Other tasks like generating and scanning many QR codes in a short space of time may take _more_ time. 
+The application responds to any request under standard database and web server timeouts (30 seconds). The system performance depends on the mobile handset, network, and internet connection capabilities. Other tasks like generating and scanning many QR codes in a short space of time may take _more_ time. 
 
 ## 2.6 Development Tools
 The project incorporates many development tools.
@@ -48,16 +48,18 @@ The project incorporates many development tools.
 
 # 3. Architecturally Significant Use Cases
 Use Case Diagram:
+![](https://github.com/KhanyileBN/dummy-repo/blob/master/uc-diagram.png)
 
 # 4. Logical (Class) View 
 
-This is a description of the logical view of the architecture. It describes the most important classes, their organization in service packages and subsystems, and the organization of these subsystems into layers. It also describes the most important use-case realizations, for example, the dynamic aspects of the architecture. A class diagram is included to illustrate the relationships between architecturally significant classes, subsystems, packages and layers.
+This is a description of the logical view of the architecture. It describes the most important classes, their organization in service packages and subsystems, and the organization of these subsystems into layers. It also describes the most important use-case realizations, for example, the dynamic aspects of the architecture. A class diagram is included to illustrate the relationships between architecturally significant classes, subsystems, packages, and layers.
 
 ## 4.1 Layering
 
-The Tutor-Tracker application is divided into 3 layers. The layering model used is based on associating each layer with a particular responsibility. This model was chosen because it separates various responsibilities from one another to improve app development, re-usability and maintenance. [[https://github.com/KhanyileBN/dummy-repo/blob/master/3%20Tier%20Layers.png|center|100px|3-Tier]]
+The Tutor-Tracker application is divided into 3 layers. The layering model used is based on associating each layer with a particular responsibility. This model was chosen because it separates various responsibilities from one another to improve app development, re-usability, and maintenance. [[https://github.com/KhanyileBN/dummy-repo/blob/master/3%20Tier%20Layers.png|center|100px|3-Tier]]
 
 ## 4.2 Architecturally Significant Design Packages
+![](https://github.com/KhanyileBN/dummy-repo/blob/master/package-diagram.png)
 
 Class Diagram:
 
@@ -69,6 +71,9 @@ Tutor Sequence Diagram:
 
 Lecturer Sequence Diagram:
 ![](https://github.com/KhanyileBN/dummy-repo/blob/master/lecture-layout.png)
+
+Administrator Sequence Diagram:
+![](https://github.com/KhanyileBN/dummy-repo/blob/master/admin-layout.png)
 
 # 6. Development View
 
@@ -85,7 +90,7 @@ The diagram below illustrates the flow of data from when it is entered to differ
 Deployment Diagram:
 ![](https://github.com/KhanyileBN/dummy-repo/blob/master/deployment_diagram.png)
 
-The client layer contains the graphical user interfaces. The actions of the different views are handled by controller classes. Controller classes invokes and instantiates objects of model classes that contain business logic. This is done to reduce complexity.
+The client layer contains graphical user interfaces. The actions of the different views are handled by controller classes. Controller classes invoke and instantiates objects of model classes that contain business logic. This is done to reduce complexity.
 
 A dichotomy of the model classes can be made; the business layer and the data layer. The business layer contains the main entity classes that process the actual functions. Interactions with the DBMS manipulate the data layer.
 
