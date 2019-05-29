@@ -80,7 +80,7 @@ Administrator Sequence Diagram:
 The figure below is a component diagram. It shows the system’s physical structure and pays attention to the system’s components and how they relate.
 
 Component Diagram:
-![](https://github.com/KhanyileBN/dummy-repo/blob/master/component%20diagram.png)
+![](https://github.com/KhanyileBN/dummy-repo/blob/master/comp-comp.png)
 
 # 7. Physical View
 
