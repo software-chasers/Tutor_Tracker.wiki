@@ -39,6 +39,7 @@ The application responds to any request under standard database and web server t
 ## 2.6 Development Tools
 The project incorporates many development tools.
 * Programming: [Java](https://www.java.com/en/)
+* IDE: [Android Studio](https://developer.android.com/studio)
 * Testing: [Codecov](https://codecov.io/)
 * Continuous Integration: [Travis CI](https://travis-ci.org/)
 * Database: [MySQL](https://www.mysql.com/)
@@ -48,7 +49,7 @@ The project incorporates many development tools.
 
 # 3. Architecturally Significant Use Cases
 Use Case Diagram:
-![](https://github.com/KhanyileBN/dummy-repo/blob/master/uc-diagram.png)
+![](https://github.com/KhanyileBN/dummy-repo/blob/master/use-case.png)
 
 # 4. Logical (Class) View 
 
