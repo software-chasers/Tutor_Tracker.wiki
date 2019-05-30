@@ -1,13 +1,13 @@
 # Some Usages for our app
 
-### Login Page
-Students can register to be users and/or login to the app as existing users.
-![Login Page](https://github.com/KhanyileBN/dummy-repo/blob/master/landing-page.png)
+### Student View
+![Student](https://github.com/KhanyileBN/dummy-repo/blob/master/student-view.jpeg)
 
-### Sign Up Page 
-If students would like to sign up they are taken to the signup page.
-![Sign Up Page](https://github.com/KhanyileBN/dummy-repo/blob/master/tutor-reg.jpg)
+### Lecturer View 
+![Lecturer](https://github.com/KhanyileBN/dummy-repo/blob/master/lecture-view.jpeg)
 
-### Tutor Main Page
-Tutors can see activities that they must attend to.
-![Tutor Main](https://github.com/KhanyileBN/dummy-repo/blob/master/main-tutor.png)
+### Admin
+![Admin](https://github.com/KhanyileBN/dummy-repo/blob/master/admin-view.jpeg)
+
+### Generate Form
+![Form](https://github.com/KhanyileBN/dummy-repo/blob/master/gen-form.jpeg)
